@@ -1,19 +1,19 @@
-store = {
+```store = {
   session: {
     user: {
-      id, username, email
-    }
+      id, username, email,
+    },
   },
   spots: {
     allSpots: [
       [spotId]: {
-        id, ownerId, name, city, state, country, lat, lng, description, price, previewImage, avgRating   
+        id, ownerId, name, city, state, country, lat, lng, description, price, previewImage, avgRating,   
       },
     ],
     spotDetails: {
       id, ownerId, name, city, state, country, lat, lng, description, price, previewImage, avgRating, 
-      Owner: { id, firstName, lastName }
-      Images: [{ id, imageableId, url }]
+      Owner: { id, firstName, lastName },
+      Images: [{ id, imageableId, url }],
     },
   },
   reviews: {
@@ -25,4 +25,4 @@ store = {
       },
     },
   },
-};
+};```
