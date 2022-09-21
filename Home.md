@@ -5,6 +5,7 @@ This website is intended to replicate a few key features and general look and fe
 
 Link to site: [https://airbnb-clone-aa-kevind.herokuapp.com/](https://airbnb-clone-aa-kevind.herokuapp.com/)
 
+<br />
 
 ## Tech Stack
   Frameworks, Libraries, and Platform:
@@ -18,6 +19,8 @@ Link to site: [https://airbnb-clone-aa-kevind.herokuapp.com/](https://airbnb-clo
   Hosting:
   
   ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white)
+
+<br />
 
 ## Preview Images
 
@@ -48,6 +51,8 @@ Link to site: [https://airbnb-clone-aa-kevind.herokuapp.com/](https://airbnb-clo
 ### Create a Review Page
 ![Staybnb-CreateReview](https://user-images.githubusercontent.com/100639799/191557593-58b960eb-ba93-4873-a839-791814545d99.png)
 
+<br />
+
 ## Run Locally
 
 * Clone/download the repo
@@ -68,15 +73,20 @@ JWT_EXPIRES_IN=604800
 npx dotenv sequelize db:migrate
 npx dotenv sequelize db:seed:all
 ```
+<br />
 
 ## Features to Add
 * Booking CRUD features (create, read, edit, delete)
 * Edit Review
 * Add Image for Review
 
+<br />
+
 ## Challenges
 * A challenging part of the project on the backend would be getting the table relationships properly associated with one another.
 * A challenging part of the project on the frontend would be getting data to show up properly in tandem with the many different dispatches. 
+
+<br />
 
 ## Things to Improve 
 * Optimize some of the backend code
