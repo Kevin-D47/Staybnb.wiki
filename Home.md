@@ -19,4 +19,77 @@ Link to site: [https://airbnb-clone-aa-kevind.herokuapp.com/](https://airbnb-clo
   
   ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white)
 
+## Preview Images
+
+### Home Page
+![Staybnb-Homepage](https://user-images.githubusercontent.com/100639799/191555181-43dfeafe-547c-4734-8061-a3a8d55d00c5.png)
+
+### Spot Details Page as Host
+![Staybnb-SpotDetails-Host](https://user-images.githubusercontent.com/100639799/191555667-c0414a2b-9878-4736-8c19-b311f189c8bb.png)
+
+### Spot Details Page as User
+![Staybnb-SpotDetails-User](https://user-images.githubusercontent.com/100639799/191556498-02c0b9b9-654d-47c1-9466-dc8290d45ecf.png)
+
+### Sign Up Page
+![Staybnb-Signup](https://user-images.githubusercontent.com/100639799/191556764-c3f34764-9880-4498-a91e-7346b81c4313.png)
+
+### Login Page
+![Staybnb-Login](https://user-images.githubusercontent.com/100639799/191556834-a07f4c66-cdaa-4a5c-8186-003db27207cc.png)
+
+### Become a Host Page
+![Staybnb-BecomeHost](https://user-images.githubusercontent.com/100639799/191557184-f01769e7-c02f-4bb8-9b76-28f2375b15ca.png)
+
+### Update Spot Page
+![Staybnb-UpdateSpot](https://user-images.githubusercontent.com/100639799/191557371-df182054-f98e-4f77-8fc0-f65ab80367b2.png)
+
+### Delete
+![Staybnb-DeleteSpot](https://user-images.githubusercontent.com/100639799/191557460-12c50e5c-3b2c-4569-beec-fd7f763ff4b1.png)
+
+### Create a Review Page
+![Staybnb-CreateReview](https://user-images.githubusercontent.com/100639799/191557593-58b960eb-ba93-4873-a839-791814545d99.png)
+
+## Run Locally
+
+* Clone/download the repo
+* Open two terminals, in one cd into the backend and the other cd into the frontend
+* In the backend run npm install and run npm start
+* In the frontend run npm install and run npm start
+
+### Environment Info
+```
+PORT=8000
+DB_FILE=db/dev.db
+JWT_SECRET=lZ1TiwPylqHtQQ==
+JWT_EXPIRES_IN=604800
+```
+
+### Database Setup
+```
+npx dotenv sequelize db:migrate
+npx dotenv sequelize db:seed:all
+```
+
+## Features to Add
+* Booking CRUD features (create, read, edit, delete)
+* Edit Review
+* Add Image for Review
+
+## Challenges
+* A challenging part of the project on the backend would be getting the table relationships properly associated with one another.
+* A challenging part of the project on the frontend would be getting data to show up properly in tandem with the many different dispatches. 
+
+## Things to Improve 
+* Optimize some of the backend code
+* Clean up my CSS and class naming
+
+
+
+
+
+
+
+
+
+
+
 
