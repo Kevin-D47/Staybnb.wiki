@@ -42,7 +42,7 @@ Link to site: [https://airbnb-clone-aa-kevind.herokuapp.com/](https://airbnb-clo
 ### Update Spot Page
 ![Staybnb-UpdateSpot](https://user-images.githubusercontent.com/100639799/191557371-df182054-f98e-4f77-8fc0-f65ab80367b2.png)
 
-### Delete
+### Delete Spot Page
 ![Staybnb-DeleteSpot](https://user-images.githubusercontent.com/100639799/191557460-12c50e5c-3b2c-4569-beec-fd7f763ff4b1.png)
 
 ### Create a Review Page
